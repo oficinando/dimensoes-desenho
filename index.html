@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimensoes Espaciais para Desenho - Leitura</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="barra-secao" aria-hidden="true">
+        <span class="barra-titulo">Dimensões Espaciais</span>
+        <span class="barra-separador">·</span>
+        <span class="barra-secao-nome"></span>
+    </div>
+
+    <header class="topo" id="topo">
+        <h1>Dimensões Espaciais para Desenho<span id="secao-atual"></span></h1>
+        <p class="subtitulo">
+            Artigo introdutório para ensino de desenho: do ponto ao volume, com exemplos e referências visuais.
+        </p>
+        <div class="controle-fonte" aria-label="Controles de tamanho da fonte">
+            <span>Tamanho da fonte:</span>
+            <button id="diminuirFonte" type="button" aria-label="Diminuir fonte">A-</button>
+            <button id="aumentarFonte" type="button" aria-label="Aumentar fonte">A+</button>
+            <button id="resetarFonte" type="button" aria-label="Restaurar fonte">A padrão</button>
+        </div>
+        <p class="info-leitura">Versao somente leitura.</p>
+        <nav class="sumario" aria-label="Sumario do artigo">
+            <a href="#introducao">Introdução</a>
+            <a href="#zero-um">0D e 1D</a>
+            <a href="#dois-d">2D</a>
+            <a href="#tres-d">3D</a>
+            <a href="#viewer-3d">Poliedros 3D</a>
+            <a href="#perspectiva">Perspectiva</a>
+            <a href="#solidos">Sólidos platônicos</a>
+            <a href="#luz-sombra">Luz e sombra</a>
+            <a href="#desenho">Aplicação no desenho</a>
+            <a href="#estudos">Materiais de estudo</a>
+            <a href="#motivacional">Motivacional</a>
+        </nav>
+    </header>
+
+    <main class="pagina-artigo">
+        <article>
+            <section id="introducao">
+                <h2>Introdução</h2>
+                <p>
+                    Este material organiza o conteúdo de dimensões espaciais em sequência didática
+                    para apoiar aulas e estudos de desenho.
+                    A ideia principal é treinar observação e construção por etapas:
+                    <strong>ponto, linha, superfície e volume</strong>.
+                </p>
+                <p>
+                    O objetivo é entender como as estruturas geométricas ajudam a desenhar com mais
+                    proporção, equilíbrio e clareza visual.
+                </p>
+            </section>
+
+            <section id="zero-um">
+                <h2>Dimensão zero e primeira dimensão</h2>
+                <h3>Dimensão zero: ponto</h3>
+                <p>
+                    O ponto marca uma posição. Ele não possui largura, altura ou profundidade.
+                    Em composição visual, o ponto atua como âncora do olhar: o olho humano é atraído instintivamente
+                    para pontos de contraste ou isolamento. Um exemplo claro é o <strong>ponto de fuga</strong> na
+                    perspectiva — mesmo sem perceber, o olho viaja pela cena até encontrá-lo.
+                </p>
+
+                <h3>Primeira dimensão: linha</h3>
+                <p>
+                    A linha reta se desloca em um único eixo e estabelece trajetória.
+                    Na primeira dimensão temos apenas largura no sentido de deslocamento,
+                    com direção para direita e esquerda.
+                    Ela é base para contorno, direção e gesto no desenho.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-1">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Exemplo de linha em plano cartesiano.</figcaption>
+                </figure>
+            </section>
+
+            <section id="dois-d">
+                <h2>Segunda dimensão (2D)</h2>
+                <p>
+                    No espaço bidimensional temos dois eixos: x e y.
+                    É o espaço das coordenadas em mapas e das figuras geométricas planas.
+                </p>
+                <p>
+                    Uma linha sinuosa já habita o espaço bidimensional, pois não está mais restrita
+                    a um único eixo.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-3">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Mapa como exemplo de representação bidimensional.</figcaption>
+                </figure>
+
+                <p>
+                    Em matemática escolar, isso aparece no plano cartesiano: localização de pontos,
+                    leitura de pares ordenados e interpretação de gráficos.
+                </p>
+                <p>
+                    Ponto zero no plano cartesiano: é a origem (0, 0), o encontro entre os eixos x e y.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-2">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Questão clássica de plano cartesiano.</figcaption>
+                </figure>
+
+                <p>
+                    O grid cartesiano é a fundação de softwares de design como <strong>Adobe Illustrator</strong> e
+                    <strong>Figma</strong>: cada objeto tem coordenadas x/y na área de trabalho. O mesmo princípio vale
+                    para mapas digitais — o <strong>Google Maps</strong> usa latitude e longitude como eixos y e x para
+                    posicionar qualquer ponto do planeta.
+                </p>
+
+                <details>
+                    <summary><strong>Curiosidade: onde fica o ponto (0, 0) no mundo real?</strong></summary>
+                    <p>
+                        Em geografia, as coordenadas (0°, 0°) — cruzamento entre o Equador e o Meridiano de Greenwich —
+                        caem no meio do Oceano Atlântico, próximo ao Golfo da Guiné, na costa oeste da África.
+                        Não há terra nesse ponto; é puramente oceano. Alguns o chamam informalmente de
+                        <em>Null Island</em>. É uma boa forma de lembrar que o ponto zero é uma convenção,
+                        não um lugar físico especial.
+                    </p>
+                </details>
+
+                <p>
+                    Figuras básicas do 2D: triângulo, quadrado e círculo.
+                    Essas formas ajudam a simplificar objetos complexos e manter proporção visual.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-4">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Triângulo, quadrado e círculo.</figcaption>
+                </figure>
+
+                <p>
+                    Sem essas formas, o trabalho de desenhar fica mais difícil.
+                    As formas geométricas básicas fazem a diferença porque têm o poder de tornar a estética
+                    algo mais proporcional, equilibrado e familiar.
+                    Elas são universais e convenientes para construir símbolos, objetos e composições.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-5">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Símbolo construído com estrutura geometrizada.</figcaption>
+                </figure>
+
+                <p>
+                    Um exemplo didático do 2D são jogos como Sonic the Hedgehog, em que o personagem
+                    se move apenas em dois eixos — horizontal e vertical — sem profundidade.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-6">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Exemplo de jogo 2D: movimento restrito a dois eixos (ex.: Sonic).</figcaption>
+                </figure>
+            </section>
+
+            <section id="tres-d">
+                <h2>Terceira dimensão (3D)</h2>
+                <p>
+                    Nós vemos e entendemos o mundo a partir de três dimensões,
+                    essa é a forma mais natural e intuitiva de percepção.
+                    Em coordenadas, isso corresponde aos eixos x, y e z,
+                    isto é, largura, altura e profundidade.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-7">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Eixos X, Y e Z.</figcaption>
+                </figure>
+
+                <p>
+                    Aplicações do 3D: arquitetura, modelagem de produto, design de produto,
+                    jogos digitais e cinema com CGI.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-8">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Criação de projeto arquitetônico.</figcaption>
+                </figure>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-9">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Renderização de projeto arquitetônico.</figcaption>
+                </figure>
+
+                <p>
+                    O eixo Z é chamado de <strong>profundidade</strong>. No desenho tradicional em papel, a profundidade
+                    é simulada pela perspectiva: a <strong>perspectiva de 1 ponto de fuga</strong> representa objetos
+                    que avançam em direção ao observador; a <strong>de 2 pontos</strong> mostra dois lados do objeto com
+                    profundidade; e a <strong>de 3 pontos</strong> adiciona distorção vertical, usada em vistas aéreas
+                    ou de vertigem.
+                </p>
+                <p>
+                    Óculos 3D foram uma inovação na área criativa para reforçar a sensação de profundidade
+                    na tela, pois percebemos profundidade a partir de dois pontos de referência visuais.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-10">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Jogos digitais (exemplo citado: Crimson Desert).</figcaption>
+                </figure>
+            </section>
+
+            <section id="viewer-3d">
+                <h2>Visualizador 3D de poliedros</h2>
+                <p>
+                    Nesta área, você pode interagir com sólidos em 3D: arraste para girar,
+                    use o scroll para aproximar/afastar e troque entre os principais poliedros regulares.
+                </p>
+                <div class="viewer-3d-toolbar">
+                    <label for="seletorPoliedro">Poliedro:</label>
+                    <select id="seletorPoliedro">
+                        <option value="cubo">Hexaedro (Cubo)</option>
+                        <option value="tetraedro">Tetraedro</option>
+                        <option value="octaedro">Octaedro</option>
+                        <option value="icosaedro">Icosaedro</option>
+                        <option value="piramide-quadrada">Pirâmide quadrada</option>
+                        <option value="prisma-triangular">Prisma triangular</option>
+                        <option value="prisma-pentagonal">Prisma pentagonal</option>
+                    </select>
+                    <button id="toggleRotacaoPoliedro" type="button">Pausar rotação</button>
+                    <button id="resetarPoliedro" type="button">Resetar visão</button>
+                </div>
+                <p id="descricaoPoliedro" class="viewer-3d-descricao"></p>
+                <div id="viewerPoliedro" class="viewer-3d-canvas" aria-label="Visualizador 3D interativo"></div>
+            </section>
+
+            <section id="perspectiva">
+                <h2>Perspectiva: simulando profundidade no papel</h2>
+                <p>
+                    Perspectiva é o conjunto de regras que permite representar o espaço tridimensional
+                    numa superfície plana. Ela se baseia em dois elementos fundamentais:
+                    a <strong>linha do horizonte</strong> (LH) — linha imaginária à altura dos olhos do observador —
+                    e o <strong>ponto de fuga</strong> (PF) — ponto onde as linhas paralelas parecem convergir.
+                </p>
+
+                <h3>Perspectiva de 1 ponto de fuga</h3>
+                <p>
+                    Usada quando o objeto está de frente para o observador. Um único ponto de fuga fica
+                    sobre a linha do horizonte. Todas as arestas que se afastam do observador
+                    convergem para esse ponto.
+                </p>
+                <ol>
+                    <li>Desenhe a linha do horizonte na altura dos olhos.</li>
+                    <li>Marque 1 ponto de fuga sobre ela.</li>
+                    <li>Desenhe a face frontal do objeto (um retângulo, por exemplo).</li>
+                    <li>Trace linhas de fuga dos quatro cantos dessa face até o ponto de fuga.</li>
+                    <li>Feche a forma com uma face traseira paralela à frontal.</li>
+                    <li>Apague as linhas auxiliares: o sólido em perspectiva está pronto.</li>
+                </ol>
+
+                <h3>Perspectiva de 2 pontos de fuga</h3>
+                <p>
+                    Usada quando o objeto está girado em relação ao observador (vê-se dois lados).
+                    Dois pontos de fuga ficam sobre a linha do horizonte, um de cada lado.
+                </p>
+                <ol>
+                    <li>Desenhe a linha do horizonte e marque PF1 (esquerda) e PF2 (direita).</li>
+                    <li>Trace a aresta vertical frontal do objeto (linha vertical ao centro).</li>
+                    <li>Do topo e da base dessa aresta, trace linhas de fuga até PF1 e até PF2.</li>
+                    <li>Defina a largura de cada face com arestas verticais paralelas.</li>
+                    <li>Feche as faces superiores convergindo para os pontos de fuga.</li>
+                </ol>
+
+                <h3>Perspectiva de 3 pontos de fuga</h3>
+                <p>
+                    Acrescenta um terceiro ponto — acima (vista de baixo, efeito de grandiosidade)
+                    ou abaixo (vista aérea) — para criar distorção vertical. Usada em arquitetura,
+                    HQs e concept art para dramatizar a cena.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-18">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Exemplo de perspectiva de 1, 2 e 3 pontos de fuga.</figcaption>
+                </figure>
+
+                <details>
+                    <summary><strong>Dica prática: linha do horizonte = altura dos olhos</strong></summary>
+                    <p>
+                        Se você se abaixar, a linha do horizonte desce com você. Se você se erguer,
+                        ela sobe. Isso explica por que a mesma cena tem aparência completamente diferente
+                        dependendo do ângulo de câmera — ou do ponto de vista do desenhista.
+                    </p>
+                </details>
+            </section>
+
+            <section id="solidos">
+                <h2>Sólidos platônicos e poliedros regulares</h2>
+                <p>
+                    Existem apenas 5 poliedros regulares: tetraedro, hexaedro (cubo), octaedro,
+                    dodecaedro e icosaedro.
+                </p>
+                <p>
+                    O que define um poliedro regular: todas as faces são polígonos regulares iguais
+                    e o mesmo número de faces encontra-se em cada vértice.
+                    Por isso existem somente cinco.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-11">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Os cinco sólidos platônicos.</figcaption>
+                </figure>
+
+                <p>
+                    Um poliedro possui faces, arestas e vértices. Esses elementos são essenciais
+                    para estudar volume e estrutura no desenho.
+                </p>
+                <p>
+                    Hexaedro (cubo): poliedro com 6 faces congruentes.
+                    Separação silábica: <em>he·xa·e·dro</em>. Pronúncia: <em>e-gza-e-dro</em>
+                    (o "x" soa como "gz", com acento forte no segundo "e").
+                </p>
+                <details>
+                    <summary><strong>Em grego, a língua de Platão</strong></summary>
+                    <p lang="el" style="font-size:1.05em; margin-bottom:6px;">
+                        Ένας κύβος ή κανονικό εξάεδρο είναι ένα πολύεδρο με έξι ίσες έδρες.
+                    </p>
+                    <p>
+                        Tradução: "Um cubo ou hexaedro regular é um poliedro com seis faces iguais."
+                        O termo vem de <em>héx</em> (seis) + <em>hédra</em> (base / face).
+                    </p>
+                </details>
+                <p>
+                    Tetraedro: corpo geométrico mais reduzido entre os cinco, comparado ao papel
+                    do triângulo no universo bidimensional.
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sólido</th>
+                            <th>Faces</th>
+                            <th>Vértices</th>
+                            <th>Arestas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tetraedro</td>
+                            <td>4 (triângulos equiláteros)</td>
+                            <td>4</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td>Hexaedro (Cubo)</td>
+                            <td>6 (quadrados)</td>
+                            <td>8</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Octaedro</td>
+                            <td>8 (triângulos equiláteros)</td>
+                            <td>6</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>Dodecaedro</td>
+                            <td>12 (pentágonos regulares)</td>
+                            <td>20</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>Icosaedro</td>
+                            <td>20 (triângulos equiláteros)</td>
+                            <td>12</td>
+                            <td>30</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-12">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Exemplos de outros poliedros.</figcaption>
+                </figure>
+
+                <h3>Espaço euclidiano</h3>
+                <p>
+                    Por volta de 300 a.C., Euclides sistematizou a geometria euclidiana,
+                    estudando relações entre ângulos e distâncias no espaço.
+                    Primeiro, a geometria plana (2D). Depois, a geometria sólida (3D).
+                </p>
+
+                <h3>Curiosidades</h3>
+                <ul>
+                    <li>Diamante bruto pode ser encontrado em forma de tetraedro.</li>
+                    <li>Pirita é conhecida por cristais com forma aproximada de cubos.</li>
+                    <li>Algumas estruturas moleculares assumem formatos de poliedros.</li>
+                </ul>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-13">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Molécula com estrutura espacial.</figcaption>
+                </figure>
+            </section>
+
+            <section id="luz-sombra">
+                <h2>Luz e sombra nos sólidos</h2>
+                <p>
+                    Entender como a luz incide sobre os sólidos é o passo seguinte ao estudo de volume.
+                    Dois conceitos são essenciais:
+                </p>
+                <ul>
+                    <li><strong>Sombra própria:</strong> área da superfície do objeto que não recebe luz direta.</li>
+                    <li><strong>Sombra projetada</strong> (ou lançada): a sombra que o objeto projeta sobre outras
+                        superfícies.</li>
+                </ul>
+
+                <h3>Como a luz se comporta em cada sólido básico</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sólido</th>
+                            <th>Característica da sombra própria</th>
+                            <th>Dica para desenhar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cubo</td>
+                            <td>Transição abrupta entre faces — cada face tem tom uniforme.</td>
+                            <td>Identifique a face de luz, a lateral e a face de sombra. Três tons distintos bastam.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Esfera</td>
+                            <td>Gradiente suave e contínuo. O ponto mais escuro não fica na borda — há reflexo de luz
+                                ambiente.</td>
+                            <td>Use esfuminho ou grafite graduado. Deixe uma faixa levemente mais clara na borda da
+                                sombra.</td>
+                        </tr>
+                        <tr>
+                            <td>Cilindro</td>
+                            <td>Gradiente curvo ao longo da lateral; topos têm tom uniforme.</td>
+                            <td>A transição de luz para sombra segue a curvatura. O topo iluminado é quase branco.</td>
+                        </tr>
+                        <tr>
+                            <td>Cone</td>
+                            <td>Gradiente do pico até a base. A linha divisória luz/sombra é diagonal.</td>
+                            <td>Esfumaçar do pico para a base, seguindo a inclinação da face.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Terminologia básica de iluminação</h3>
+                <ul>
+                    <li><strong>Luz direta:</strong> área mais clara, voltada para a fonte de luz.</li>
+                    <li><strong>Meia-luz:</strong> zona de transição entre luz e sombra.</li>
+                    <li><strong>Núcleo da sombra:</strong> faixa mais escura da sombra própria.</li>
+                    <li><strong>Luz refletida:</strong> claridade sutil na borda da sombra, causada pela reflexão do
+                        ambiente.</li>
+                    <li><strong>Ponto de realce</strong> (highlight): o reflexo mais brilhante da fonte de luz.</li>
+                </ul>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-19">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Comparação de luz e sombra nos sólidos básicos.</figcaption>
+                </figure>
+            </section>
+
+            <section id="desenho">
+                <h2>Aplicação no desenho</h2>
+                <p>
+                    No desenho, as formas básicas (cubo, esfera, cilindro, cone e pirâmide)
+                    ajudam a simplificar anatomia, objetos e cenários.
+                </p>
+                <p>
+                    O manequim articulado é um bom exemplo de estudo por volumes:
+                    segmentos cilíndricos e juntas esféricas.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-14">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Manequim de madeira articulado.</figcaption>
+                </figure>
+
+                <p>
+                    Exemplo prático: o braço pode ser simplificado em cilindros conectados por esfera
+                    na articulação do ombro e do cotovelo.
+                    A pirâmide também pode variar na quantidade de faces.
+                </p>
+                <p>
+                    Esse método de simplificar a figura humana em cilindros, esferas e caixas é clássico na animação: os
+                    animadores da <strong>Disney</strong> o usavam para garantir volume e clareza de leitura em qualquer
+                    ângulo. O livro <em>Figure Drawing for All It's Worth</em>, de <strong>Andrew Loomis</strong>,
+                    popularizou essa abordagem e ainda é referência obrigatória para quem estuda anatomia artística.
+                </p>
+
+                <h3>Proporção humana: a régua de 8 cabeças</h3>
+                <p>
+                    Um adulto idealizado mede aproximadamente <strong>8 cabeças de altura</strong> — isto é,
+                    empilhando 8 vezes a altura da cabeça, obtemos a altura total do corpo.
+                    Essa convenção, central nos estudos de Loomis, serve como grade interna:
+                </p>
+                <ul>
+                    <li><strong>1ª cabeça:</strong> da coroa ao queixo.</li>
+                    <li><strong>2ª cabeça:</strong> queixo até os mamilos.</li>
+                    <li><strong>3ª cabeça:</strong> mamilos até o umbigo.</li>
+                    <li><strong>4ª cabeça:</strong> umbigo até a virilha.</li>
+                    <li><strong>5ª–6ª cabeça:</strong> coxa até o joelho.</li>
+                    <li><strong>7ª–8ª cabeça:</strong> joelho até o chão.</li>
+                </ul>
+                <p>
+                    Para figuras estilizadas (mangá, super-heróis) a proporção pode chegar a 9 ou 10 cabeças.
+                    Para crianças pequenas, é de 4 a 5 — o que explica a sensação de "fofura" das proporções infantis.
+                </p>
+
+                <h3>Contorno vs. linha de construção</h3>
+                <ul>
+                    <li>
+                        <strong>Linha de construção:</strong> traço leve, exploratório, feito com pouca pressão.
+                        Serve para encontrar proporções e estruturar volumes antes de comprometer o traço.
+                        Pode — e deve — ser apagada ou sobreposta.
+                    </li>
+                    <li>
+                        <strong>Contorno:</strong> traço mais firme que define a borda visível do objeto.
+                        É aplicado <em>depois</em> que a construção está certa. Um bom contorno varia de
+                        espessura para criar ilusão de volume: bordas externas mais grossas,
+                        dobras internas mais finas.
+                    </li>
+                </ul>
+                <p>
+                    O erro mais comum de iniciantes é tentar fazer o contorno final logo no primeiro traço.
+                    O processo correto é: <em>construir leve → verificar proporções → fortalecer o contorno</em>.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-15">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Corpos básicos para desenho.</figcaption>
+                </figure>
+
+                <ul>
+                    <li><a href="https://posemy.art/pt/" target="_blank" rel="noopener noreferrer">PoseMy.Art</a>
+                        para treino de pose em 3D.</li>
+                    <li><a href="https://pt.wikipedia.org/wiki/Cubo" target="_blank"
+                            rel="noopener noreferrer">Wikipedia: Cubo</a>.</li>
+                    <li><a href="https://pt.wikipedia.org/wiki/Espa%C3%A7o_euclidiano" target="_blank"
+                            rel="noopener noreferrer">Wikipedia: Espaço euclidiano</a>.</li>
+                </ul>
+            </section>
+
+            <section id="estudos">
+                <h2>Materiais de estudo recomendados</h2>
+                <p>
+                    Apostila recomendada: Action Cartooning, de Ben Caldwell.
+                    Começa com proporções masculinas e femininas e traz exercícios,
+                    orientações e conselhos para criação de personagens do zero.
+                </p>
+                <p>
+                    Para treino complementar, também é recomendado estudar os tutoriais do canal
+                    Bam Animation, produzido por profissionais com experiência internacional.
+                </p>
+            </section>
+
+            <section id="motivacional">
+                <h2>Bloco motivacional: James Cameron</h2>
+                <p>
+                    Exemplo de trajetória criativa: Cameron estudou filosofia e sempre foi uma pessoa imaginativa, que
+                    gostava de inventar seu próprio universo e de desenhar. Trabalhou como caminhoneiro e, nas horas
+                    vagas, escrevia e fazia desenhos.
+                    Depois de assistir Star Wars (1977), decidiu migrar para o cinema abraçando as oportunidades no ramo
+                    da cinematografia aceitando cargos de menor importância.
+                    O caso reforça a ideia de repertório, prática e aproveitamento de oportunidade.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-16">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>James Cameron.</figcaption>
+                </figure>
+
+                <p>
+                    CGI (Computer-Generated Imagery) é o uso de imagens geradas por computador
+                    para criar ou complementar cenas.
+                </p>
+                <p>
+                    No caso de Avatar (2009), o filme foi muito discutido pelo roteiro,
+                    mas se destacou por recordes de bilheteria e por avanços técnicos no uso de CGI.
+                </p>
+
+                <figure>
+                    <div class="zona-drop" data-zona="zona-17">
+                        <div class="zona-placeholder"><span>Arraste uma imagem ou vídeo aqui</span></div>
+                    </div>
+                    <figcaption>Parte de Avatar (em vez de desenho de Neytiri).</figcaption>
+                </figure>
+
+                <p>
+                    Referência para aprofundar: entrevista de James Cameron no Jay Shetty Podcast.<br>
+                    <a href="https://www.youtube.com/watch?v=U3QwHpmMqbw" target="_blank" rel="noopener noreferrer">▶
+                        Assistir no YouTube</a>
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Filme</th>
+                            <th>Ano</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>The Terminator</td>
+                            <td>1984</td>
+                        </tr>
+                        <tr>
+                            <td>Aliens</td>
+                            <td>1986</td>
+                        </tr>
+                        <tr>
+                            <td>Titanic</td>
+                            <td>1997</td>
+                        </tr>
+                        <tr>
+                            <td>Avatar</td>
+                            <td>2009</td>
+                        </tr>
+                        <tr>
+                            <td>Avatar: The Way of Water</td>
+                            <td>2022</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>Versão em formato de artigo, com linguagem revisada e imagens sugeridas do conteúdo.</p>
+        <button id="topButton" type="button">Voltar ao topo</button>
+    </footer>
+
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar mídia" hidden>
+        <button id="lightbox-fechar" aria-label="Fechar">&times;</button>
+        <div id="lightbox-conteudo"></div>
+        <span id="lightbox-hint">Scroll para zoom &nbsp;&bull;&nbsp; Arraste para mover &nbsp;&bull;&nbsp; Esc para
+            fechar</span>
+    </div>
+
+    <script src="autoload.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
